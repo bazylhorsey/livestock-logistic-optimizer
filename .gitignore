@@ -133,6 +133,3 @@ dmypy.json
 *.sol
 # macOS
 .DS_Store
-
-# Gurobi licenses
-*.lic
