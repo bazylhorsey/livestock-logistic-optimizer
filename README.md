@@ -72,12 +72,30 @@ proves successful some of these may be wise to consider.
 
 A mixed-integer programming (MIP) formulation for the brooder allocation problem.
 
+## Running It
+
+There are two notebooks. Both solve the full network in `data/large` and reach the same totals.
+
+- `brooder_allocation.ipynb` uses Gurobi. It covers the problem description, the original model, a stricter version of the model, and a test of how sensitive the plan is to late finishers.
+- `brooder_allocation_highs.ipynb` uses [HiGHS](https://highs.dev), an open-source solver that needs no license.
+
+To install everything:
+
+```
+pip install pandas gurobipy highspy jupyter
+```
+
+| Model | One-way distance to fill every finisher once |
+|---|---|
+| Original: each brooder's finishers hold two flocks in total | 24,938.3 km |
+| Stricter A/B: finishers split into two groups that each hold a full flock | 24,991.4 km |
+
 ## Licensing
 
-In order to run this Jupyter Notebook properly, you must have a valid Gurobi license. If you do not have one, you can request
-an [evaluation license](https://www.gurobi.com/downloads/request-an-evaluation-license/?utm_source=Github&utm_medium=website_JupyterME&utm_campaign=CommercialDataScience)
-as a _commercial user_, or download a [free license](https://www.gurobi.com/academia/academic-program-and-licenses/?utm_source=Github&utm_medium=website_JupyterME&utm_campaign=AcademicDataScience)
-as an _academic user_.
+You don't need a paid license to run the Gurobi notebook. `pip install gurobipy` includes a free size-limited license
+(up to 2,000 variables and 2,000 constraints, for non-production use), and every model here fits within it. For larger
+models, Gurobi offers [academic](https://www.gurobi.com/academia/academic-program-and-licenses/) and
+[evaluation](https://www.gurobi.com/downloads/request-an-evaluation-license/) licenses.
 
 <!-- ## HTML Example URL
 
