@@ -1,6 +1,6 @@
-# The free license built into gurobipy expires. Version 12's ran out in November 2026.
+# The free license built into gurobipy 14 lasts until November 2028.
 # If you see "License expired", upgrade gurobipy.
-gurobipy>=13
+gurobipy>=14
 jupyter
 matplotlib>=3.9
 pandas>=2.2
