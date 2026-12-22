@@ -6,6 +6,7 @@ authors:
   - family-names: Horsey
     given-names: Bazyl
 repository-code: https://github.com/bazylhorsey/livestock-logistic-optimizer
+license: MIT
 preferred-citation:
   type: article
   title: Implementing concepts from green logistics in the turkey production supply chain

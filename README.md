@@ -49,3 +49,7 @@ You don't need a paid Gurobi license. `gurobipy` comes with a free one for non-p
 ## Cite it
 
 > Wilson G, Horsey B, Stone R (2024). Implementing concepts from green logistics in the turkey production supply chain. *Frontiers in Sustainability* 5:1416964. https://doi.org/10.3389/frsus.2024.1416964
+
+## License
+
+The code is under the [MIT License](LICENSE). The data in `data/` comes from the company in the study and isn't covered by it.
