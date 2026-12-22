@@ -3,7 +3,7 @@
 ## Objective
 
 A large turkey grower must transport young turkeys from barns called brooders to barns
-called finishers. There are 10 brooders and 62 finishers within a ~50 mile radius of the
+called finishers. There are 10 brooders and 66 finishers within a ~50 mile radius of the
 processing facility. Currently, the company transports birds from the brooder to the first
 available (or one of a few available) finisher even if they must transport to the furthest finisher
 from the brooder that is being emptied that week. Therefore, if a linear program (LP) could be
@@ -13,27 +13,27 @@ transportation costs and bird mortality.
 ## Motivation
 
 The company does not currently have a license for any of the more expensive linear
-programming software that are capable of solving a problem so large (with 620 decision
+programming software that are capable of solving a problem so large (with 660 decision
 variables). Before spending a lot of money on this type of software they have tasked an
 employee with setting up a preliminary, scaled-down problem with some of the available free
 software. This scaled-down version of the problem will consider only 4 brooders and 29 finishers
-(116 decision variables).
+(116 decision variables), found in `data/test`. The notebook solves the full network in `data/large`.
 
 ## Problem Description
 
-The objective function of the problem will be to minimize the miles driven between
+The objective function of the problem will be to minimize the kilometers driven between
 brooders and finishers over one year
 Before constraints can be written, a proper understanding of the turkey growing operation
 must be acquired. The birds (called “poults” at this point in their life) are purchased and
 delivered at one day old from nearby hatcheries and spend roughly the first 35 days of their lives
-living in barns called brooders. A brooder can typically hold anywhere between 100,000 and
-170,000 poults. After 35 days have elapsed and the poults have nearly outgrown the brooder barn
+living in barns called brooders. A brooder can typically hold anywhere between 110,000 and
+187,000 poults. After 35 days have elapsed and the poults have nearly outgrown the brooder barn
 they are transported on trucks (approximately 3,000 at a time) to farms called finishers. A
 finisher is comprised of two to five barns with each barn having a capacity of 11,000 birds. After
 brooder barns are emptied they are cleaned and the bedding (of sawdust) is changed; this process
-typically takes about 19 days. Once birds have been emptied into a finisher they grow for an
+typically takes about 25 days. Once birds have been emptied into a finisher they grow for an
 additional 105 days before being loading onto trucks and are taken to the plant. After a finisher is
-emptied it is cleaned over a period of roughly 20 days and prepared for the next flock of birds.
+emptied it is cleaned over a period of roughly 15 days and prepared for the next flock of birds.
 Several years ago there was an international pandemic of avian flu which culled the birds
 of many poultry operations in the region and around the world. Since that avian flu outbreak
 poultry growers have enacted strict biosecurity measures to ensure the health and quality of their
@@ -61,7 +61,7 @@ mortality or the hatchery slightly underdelivering on an order
 for longer than 35 or 105 days. For example, if the processing facility is unable to keep
 up with the production schedule (which was determine 1-2 years in advance) due to
 insufficient labor, birds may end up staying in a finisher for an additional 30 days or
-more. Additionally, a farmer may take shorter or longer than 19 or 20 days to clean their
+more. Additionally, a farmer may take shorter or longer than 25 or 15 days to clean their
 barn after it is emptied
 
 While important to consider, these points will not be factored into this particular model
