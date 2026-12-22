@@ -74,19 +74,23 @@ A mixed-integer programming (MIP) formulation for the brooder allocation problem
 
 ## Running It
 
-`brooder_allocation.ipynb` solves the full network in `data/large`. It covers the problem description, the original model,
-a stricter version of the model, and a test of how sensitive the plan is to late finishers.
-
-To install everything:
+Start with `brooder_allocation.ipynb`. It explains how the farms work, builds the model, and compares the plan with the
+company's own records.
 
 ```
-pip install pandas gurobipy jupyter
+pip install pandas matplotlib gurobipy jupyter
 ```
 
-| Model | One-way distance to fill every finisher once |
-|---|---|
-| Original: each brooder's finishers hold two flocks in total | 24,938.3 km |
-| Stricter A/B: finishers split into two groups that each hold a full flock | 24,991.4 km |
+| Plan | One-way distance to fill every finisher once | Distance per year |
+|---|---|---|
+| Original: each brooder's finishers hold two flocks in total | 24,938.3 km | 151,708 km |
+| Recommended: finishers split into two groups that each hold a full flock | 24,991.4 km | 152,031 km |
+
+The charts are drawn by `figures.py`. The data is in `data/large`:
+
+- `brooder.csv`, `finisher.csv` and `distance.csv`: farm sizes, truckloads and one-way distances
+- `published_plan.csv`: the assignments published in the paper
+- `company_trips.csv`: yearly trips and birds lost by distance, averaged over 2020 and 2021, from Table 4 of the paper
 
 ## Licensing
 
