@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite the paper.
+title: Brooder allocation optimizer for turkey logistics
+type: software
+authors:
+  - family-names: Horsey
+    given-names: Bazyl
+repository-code: https://github.com/bazylhorsey/livestock-logistic-optimizer
+license: MIT
+preferred-citation:
+  type: article
+  title: Implementing concepts from green logistics in the turkey production supply chain
+  authors:
+    - family-names: Wilson
+      given-names: Griffin
+    - family-names: Horsey
+      given-names: Bazyl
+    - family-names: Stone
+      given-names: Richard
+  journal: Frontiers in Sustainability
+  volume: 5
+  start: 1416964
+  year: 2024
+  month: 7
+  doi: 10.3389/frsus.2024.1416964
+  url: https://doi.org/10.3389/frsus.2024.1416964
